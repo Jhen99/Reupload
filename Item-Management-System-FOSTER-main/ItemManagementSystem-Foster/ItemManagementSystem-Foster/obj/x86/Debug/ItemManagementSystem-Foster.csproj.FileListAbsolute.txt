@@ -1,0 +1,14 @@
+C:\Users\statio136\Desktop\ItemManagementSystem-Foster\ItemManagementSystem-Foster\bin\Debug\ItemManagementSystem-Foster.exe
+C:\Users\statio136\Desktop\ItemManagementSystem-Foster\ItemManagementSystem-Foster\bin\Debug\ItemManagementSystem-Foster.pdb
+C:\Users\statio136\Desktop\ItemManagementSystem-Foster\ItemManagementSystem-Foster\obj\x86\Debug\ItemManagementSystem_Foster.Form1.resources
+C:\Users\statio136\Desktop\ItemManagementSystem-Foster\ItemManagementSystem-Foster\obj\x86\Debug\ItemManagementSystem_Foster.Properties.Resources.resources
+C:\Users\statio136\Desktop\ItemManagementSystem-Foster\ItemManagementSystem-Foster\obj\x86\Debug\ItemManagementSystem-Foster.csproj.GenerateResource.Cache
+C:\Users\statio136\Desktop\ItemManagementSystem-Foster\ItemManagementSystem-Foster\obj\x86\Debug\ItemManagementSystem-Foster.exe
+C:\Users\statio136\Desktop\ItemManagementSystem-Foster\ItemManagementSystem-Foster\obj\x86\Debug\ItemManagementSystem-Foster.pdb
+C:\Users\yana\Desktop\JINJIN college\2ND SEM\DASTRUC\Item-Management-System-FOSTER-main\ItemManagementSystem-Foster\ItemManagementSystem-Foster\obj\x86\Debug\ItemManagementSystem-Foster.exe
+C:\Users\yana\Desktop\JINJIN college\2ND SEM\DASTRUC\Item-Management-System-FOSTER-main\ItemManagementSystem-Foster\ItemManagementSystem-Foster\obj\x86\Debug\ItemManagementSystem-Foster.pdb
+C:\Users\yana\Desktop\JINJIN college\2ND SEM\DASTRUC\Item-Management-System-FOSTER-main\ItemManagementSystem-Foster\ItemManagementSystem-Foster\bin\Debug\ItemManagementSystem-Foster.exe
+C:\Users\yana\Desktop\JINJIN college\2ND SEM\DASTRUC\Item-Management-System-FOSTER-main\ItemManagementSystem-Foster\ItemManagementSystem-Foster\bin\Debug\ItemManagementSystem-Foster.pdb
+C:\Users\yana\Desktop\JINJIN college\2ND SEM\DASTRUC\Item-Management-System-FOSTER-main\ItemManagementSystem-Foster\ItemManagementSystem-Foster\obj\x86\Debug\ItemManagementSystem_Foster.Form1.resources
+C:\Users\yana\Desktop\JINJIN college\2ND SEM\DASTRUC\Item-Management-System-FOSTER-main\ItemManagementSystem-Foster\ItemManagementSystem-Foster\obj\x86\Debug\ItemManagementSystem_Foster.Properties.Resources.resources
+C:\Users\yana\Desktop\JINJIN college\2ND SEM\DASTRUC\Item-Management-System-FOSTER-main\ItemManagementSystem-Foster\ItemManagementSystem-Foster\obj\x86\Debug\ItemManagementSystem-Foster.csproj.GenerateResource.Cache
